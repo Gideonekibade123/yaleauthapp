@@ -6,7 +6,7 @@ GENDER=(
     ('Male', 'Male'),
     ('Female', 'Female'),
 )
-class profile(models.Model):
+class Profile(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE) 
     fullname = models.CharField(max_length=50)
     username = models.CharField(max_length=50, unique=True)
